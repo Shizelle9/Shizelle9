@@ -1,6 +1,9 @@
-## Hi! My name is Shizelle and I'm a junior at Sierra Vista High School enrolled in Psychology 101, English 101, and History 102. Currently I am getting my Security+ certification and soon to get my Ethical Hacker cert too in my Cybersecurity Advanced Studies class. I am currently open to all of cybersecurity since I am still learning and would like to have more experience within the topic to sharpen my skills. 
+## Hi! 
+
+My name is Shizelle and I'm a junior at Sierra Vista High School enrolled in Psychology 101, English 101, and History 102. Currently I am getting my Security+ certification and soon to get my Ethical Hacker cert too in my Cybersecurity Advanced Studies class. I am currently open to all of cybersecurity since I am still learning and would like to have more experience within the topic to sharpen my skills. 
 
 Here's my contact information if interested: 
+
 Personal email: shizelle09@hotmail.com
 
 <!--
